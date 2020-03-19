@@ -1,4 +1,5 @@
-Welcome to the webhookwithazurefunc wiki!
+# Welcome to the webhookwithazurefunc wiki!
 
-Testing Webhook
-Testing Webhook - 1
+## Testing Webhook
+## Testing Webhook - 1
+## Testing Webhook - 2
